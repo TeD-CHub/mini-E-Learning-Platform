@@ -1,0 +1,195 @@
+/* ====== Global Reset ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f9fafb;
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ====== Header ====== */
+.header {
+  background: #4caf50;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ====== Auth Section ====== */
+.auth-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-box {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  max-width: 350px;
+  width: 100%;
+}
+
+.auth-box h2 {
+  font-family: "Playfair Display", serif;
+  margin-bottom: 0.5rem;
+}
+
+.auth-box p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 1rem;
+}
+
+/* ====== Buttons ====== */
+.btn {
+  background: #4caf50;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: #43a047;
+  transform: translateY(-2px);
+}
+
+.btn.small {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+/* ====== Course List ====== */
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.course-card h3 {
+  color: #2e7d32;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 0.5rem;
+}
+
+.course-card p {
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.course-card[data-status="Completed"] {
+  border-left: 5px solid #4caf50;
+}
+
+/* ====== Course Detail ====== */
+.course-detail {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.course-detail h2 {
+  font-family: "Playfair Display", serif;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+
+.course-detail p {
+  margin-bottom: 1rem;
+}
+
+.lessons {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.lesson {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.lesson:last-child {
+  border-bottom: none;
+}
+
+/* ====== Progress Bar ====== */
+.progress-bar {
+  background: #e0e0e0;
+  border-radius: 8px;
+  height: 12px;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+.progress {
+  background: #4caf50;
+  height: 100%;
+  width: 0%;
+  transition: width 0.5s ease-in-out;
+}
+
+/* ====== Footer ====== */
+.footer {
+  background: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+/* ====== Utilities ====== */
+.hidden {
+  display: none;
+}
